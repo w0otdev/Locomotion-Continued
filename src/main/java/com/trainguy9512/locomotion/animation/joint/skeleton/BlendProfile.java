@@ -1,7 +1,6 @@
 package com.trainguy9512.locomotion.animation.joint.skeleton;
 
 import com.google.common.collect.Maps;
-import net.minecraft.util.Mth;
 
 import java.util.Map;
 import java.util.Set;
@@ -41,7 +40,7 @@ public class BlendProfile extends SkeletonPropertyDefinition<Float> {
          * @param durationMultiplier    Float value between 0 and 1.
          */
         public Builder defineForJoint(String jointName, float durationMultiplier) {
-            this.jointDurationMultipliers.put(jointName, Mth.clamp(durationMultiplier, 0.001f, 1f));
+            this.jointDurationMultipliers.put(jointName, Math.clamp(durationMultiplier, 0.001f, 1f));
             return this;
         }
 
@@ -61,7 +60,7 @@ public class BlendProfile extends SkeletonPropertyDefinition<Float> {
          * @param weight                Weight value between 0 and 1.
          */
         public Builder defineForCustomAttribute(String customAttributeName, float weight) {
-            this.customAttributeDurationMultipliers.put(customAttributeName, Mth.clamp(weight, 0f, 1f));
+            this.customAttributeDurationMultipliers.put(customAttributeName, Math.clamp(weight, 0f, 1f));
             return this;
         }
 

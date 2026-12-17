@@ -9,6 +9,7 @@
     "game.MixinLevelChunk",
     "game.MixinMinecraft",
     "game.MixinMultiPlayerGameMode",
+    "game.MixinSoundManager",
     "item.MixinBlocksAttacks",
     "item.MixinItemTransform",
     "item.property.MixinCrossbowPull",

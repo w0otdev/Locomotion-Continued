@@ -56,17 +56,18 @@ public class MixinItemInHandRenderer {
         }
     }
 
-    @WrapOperation(method = {"renderOneHandedMap", "renderTwoHandedMap"}, at = @At(value = "INVOKE",
-            target = "Lnet/minecraft/client/renderer/FirstPersonHandsAndItemsRenderer;renderMap(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;ILnet/minecraft/world/item/ItemStack;ZLnet/minecraft/client/renderer/state/level/FirstPersonHandsAndItemsRenderState;)V"))
+    @WrapOperation(method = {"submitOneHandedMap", "submitTwoHandedMap"}, at = @At(value = "INVOKE",
+            target = "Lnet/minecraft/client/renderer/FirstPersonHandsAndItemsRenderer;submitMap(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;IZLnet/minecraft/client/renderer/state/level/FirstPersonHandsAndItemsRenderState;)V"))
     private void locomotion$transformVanillaMap(FirstPersonHandsAndItemsRenderer renderer, PoseStack poseStack, SubmitNodeCollector collector,
-                                               int light, ItemStack stack, boolean mainHand, FirstPersonHandsAndItemsRenderState hands,
+                                               int light, boolean mainHand, FirstPersonHandsAndItemsRenderState hands,
                                                Operation<Void> original, @Local(argsOnly = true) PlayerRenderState player) {
+        ItemStack stack = mainHand ? hands.mainHandItem : hands.offHandItem;
         boolean left = player.avatarRenderState != null
                 && (mainHand ? player.avatarRenderState.mainArm : player.avatarRenderState.mainArm.getOpposite()) == HumanoidArm.LEFT;
         poseStack.pushPose();
         try {
             locomotion$applyTransform(poseStack, stack, left);
-            original.call(renderer, poseStack, collector, light, stack, mainHand, hands);
+            original.call(renderer, poseStack, collector, light, mainHand, hands);
         } finally {
             poseStack.popPose();
         }

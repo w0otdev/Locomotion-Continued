@@ -12,6 +12,7 @@ import com.trainguy9512.locomotion.animation.pose.function.statemachine.*;
 import com.trainguy9512.locomotion.animation.util.Easing;
 import com.trainguy9512.locomotion.animation.util.TimeSpan;
 import com.trainguy9512.locomotion.animation.util.Transition;
+import com.trainguy9512.locomotion.sound.LocomotionSounds;
 import net.minecraft.network.protocol.game.ClientboundMoveEntityPacket;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.ItemStack;
@@ -116,6 +117,8 @@ public class FirstPersonMining {
                         .setLooping(true)
                         .setResetStartTimeOffset(TimeSpan.of60FramesPerSecond(10))
                         .setPlayRate(getMiningPlayRateFunction(1.1f))
+                        // "swing" marker sits on the fastest frame of the strike; swords use this mining loop too.
+                        .bindToTimeMarker("swing", context -> LocomotionSounds.playMiningSwingSound(context.getDriverValue(FirstPersonDrivers.MAIN_HAND_ITEM)))
                         .build(),
                 SequencePlayerFunction.builder(FirstPersonAnimationSequences.HAND_TOOL_RAISE)
                         .setResetStartTimeOffset(TimeSpan.of60FramesPerSecond(4))

@@ -56,6 +56,10 @@
   "locomotion.config.option.enable_first_person_renderer.description": "Bật hoặc tắt bộ render animation góc nhìn thứ nhất của Locomotion. Tắt tùy chọn này để dùng bộ render mặc định của Vanilla hoặc để tương thích với các mod can thiệp vào tay góc nhìn thứ nhất của Vanilla.",
   "locomotion.config.option.enable_first_person_renderer.enabled": "Bật",
   "locomotion.config.option.enable_first_person_renderer.disabled": "Tắt",
+  "locomotion.config.option.enable_first_person_sounds.name": "Âm thanh vũ khí và chiến đấu",
+  "locomotion.config.option.enable_first_person_sounds.description": "Phát hiệu ứng âm thanh của Locomotion khi đổi vật phẩm trên tay, vung vũ khí, đánh trúng mục tiêu và kéo cung hoặc nạp đinh ba.",
+  "locomotion.config.option.use_new_tool_equip_animations.name": "Animation cầm công cụ mới",
+  "locomotion.config.option.use_new_tool_equip_animations.description": "Cuốc chim, rìu, xẻng và cuốc đất mỗi loại có animation cầm lên riêng. Tắt để dùng lại animation chung cũ.",
 
   "locomotion.config.group.first_person_camera_shake.name": "Rung camera",
   "locomotion.config.group.first_person_camera_shake.description": "Thiết lập cường độ rung camera trong các animation.",

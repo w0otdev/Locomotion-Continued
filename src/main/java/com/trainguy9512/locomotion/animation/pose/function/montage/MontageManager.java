@@ -12,9 +12,13 @@ import com.trainguy9512.locomotion.animation.util.TimeSpan;
 import com.trainguy9512.locomotion.animation.util.Transition;
 import net.minecraft.resources.Identifier;
 
+import com.trainguy9512.locomotion.animation.data.PoseTickEvaluationContext;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
+import java.util.Set;
+import java.util.function.Consumer;
 
 public class MontageManager {
 
@@ -27,7 +31,11 @@ public class MontageManager {
     }
 
     public void tick() {
-        this.montageStack.forEach(MontageInstance::tick);
+        this.tick(null);
+    }
+
+    public void tick(PoseTickEvaluationContext context) {
+        this.montageStack.forEach(instance -> instance.tick(context));
         this.montageStack.removeIf(montageInstance -> montageInstance.ticksElapsed.getPreviousValue() > montageInstance.tickLength + (1 - montageInstance.configuration.transitionOutCrossfadeWeight()) * montageInstance.configuration.transitionOut().duration().inTicks());
         this.montageStack.removeIf(montageInstance -> {
             if (montageInstance.hasBeenInterrupted) {
@@ -174,9 +182,23 @@ public class MontageManager {
             return new MontageInstance(configuration, driverGetter);
         }
 
-        private void tick() {
+        private void tick(PoseTickEvaluationContext context) {
             this.ticksElapsed.pushCurrentToPrevious();
             this.ticksElapsed.modifyValue(currentValue -> currentValue + this.playRate);
+            if (!this.hasBeenInterrupted && !this.configuration.timeMarkerBindings().isEmpty()) {
+                AnimationSequence sequence = LocomotionResources.getOrThrowAnimationSequence(this.configuration.animationSequence());
+                Set<String> timeMarkersToFire = sequence.getMarkersInRange(
+                        TimeSpan.ofTicks(this.ticksElapsed.getPreviousValue()),
+                        TimeSpan.ofTicks(this.ticksElapsed.getCurrentValue()),
+                        false
+                );
+                for (String timeMarker : timeMarkersToFire) {
+                    Consumer<PoseTickEvaluationContext> binding = this.configuration.timeMarkerBindings().get(timeMarker);
+                    if (binding != null) {
+                        binding.accept(context);
+                    }
+                }
+            }
         }
 
         private void interrupt(Transition transition) {

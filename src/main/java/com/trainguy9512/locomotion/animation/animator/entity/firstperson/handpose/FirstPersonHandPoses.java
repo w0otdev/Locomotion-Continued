@@ -74,7 +74,8 @@ public class FirstPersonHandPoses {
             FirstPersonAnimationSequences.HAND_TOOL_POSE,
             itemStack -> itemStack.is(ItemTags.PICKAXES),
             60)
-            .setRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_RAISE)
+            .setRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_PICKAXE_RAISE)
+            .setLegacyRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_RAISE)
             .setLowerSequence(FirstPersonAnimationSequences.HAND_TOOL_LOWER)
             .build());
     public static final Identifier AXE = register(LocomotionMain.makeIdentifier("axe"), HandPoseDefinition.builder(
@@ -83,7 +84,8 @@ public class FirstPersonHandPoses {
             FirstPersonAnimationSequences.HAND_TOOL_POSE,
             itemStack -> itemStack.is(ItemTags.AXES),
             50)
-            .setRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_RAISE)
+            .setRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_AXE_RAISE)
+            .setLegacyRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_RAISE)
             .setLowerSequence(FirstPersonAnimationSequences.HAND_TOOL_LOWER)
             .setMiningPoseFunctionSuppler(FirstPersonMining::constructAxeMiningPoseFunction)
             .build());
@@ -93,7 +95,8 @@ public class FirstPersonHandPoses {
             FirstPersonAnimationSequences.HAND_TOOL_POSE,
             itemStack -> itemStack.is(ItemTags.SHOVELS),
             40)
-            .setRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_RAISE)
+            .setRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_SHOVEL_RAISE)
+            .setLegacyRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_RAISE)
             .setLowerSequence(FirstPersonAnimationSequences.HAND_TOOL_LOWER)
             .setMiningPoseFunctionSuppler(FirstPersonMining::constructShovelMiningPoseFunction)
             .build());
@@ -103,7 +106,8 @@ public class FirstPersonHandPoses {
             FirstPersonAnimationSequences.HAND_TOOL_POSE,
             itemStack -> itemStack.is(ItemTags.HOES),
             40)
-            .setRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_RAISE)
+            .setRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_HOE_RAISE)
+            .setLegacyRaiseSequence(FirstPersonAnimationSequences.HAND_TOOL_RAISE)
             .setLowerSequence(FirstPersonAnimationSequences.HAND_TOOL_LOWER)
             .build());
     public static final Identifier SWORD = register(LocomotionMain.makeIdentifier("sword"), HandPoseDefinition.builder(
@@ -228,12 +232,23 @@ public class FirstPersonHandPoses {
             Supplier<PoseFunction<LocalSpacePose>> miningPoseFunctionSupplier,
             BiFunction<DriverGetter, InteractionHand, Identifier> currentBasePoseSupplier,
             Identifier raiseSequence,
+            Identifier legacyRaiseSequence,
             Identifier lowerSequence,
             Transition raiseToPoseTransition,
             Transition poseToLowerTransition,
             ItemRenderType itemRenderType,
             InteractionHand[] handsToUsePoseIn
     ) {
+
+        /**
+         * Returns the raise sequence to use, falling back to the legacy one when the new tool equip animations are turned off.
+         */
+        public Identifier resolveRaiseSequence() {
+            if (this.legacyRaiseSequence == null || LocomotionMain.CONFIG.data().firstPersonPlayer.useNewToolEquipAnimations) {
+                return this.raiseSequence;
+            }
+            return this.legacyRaiseSequence;
+        }
 
         public String getRaiseStateIdentifier() {
             return this.stateIdentifier + "_raise";
@@ -276,6 +291,7 @@ public class FirstPersonHandPoses {
 
             private Supplier<PoseFunction<LocalSpacePose>> miningPoseFunctionSupplier;
             private Identifier raiseSequence;
+            private Identifier legacyRaiseSequence;
             private Identifier lowerSequence;
             private Transition raiseToPoseTransition;
             private Transition poseToLowerTransition;
@@ -306,6 +322,14 @@ public class FirstPersonHandPoses {
 
             public Builder setRaiseSequence(Identifier sequence) {
                 this.raiseSequence = sequence;
+                return this;
+            }
+
+            /**
+             * Raise sequence used instead of the regular one when the new tool equip animations are turned off in the config.
+             */
+            public Builder setLegacyRaiseSequence(Identifier sequence) {
+                this.legacyRaiseSequence = sequence;
                 return this;
             }
 
@@ -348,6 +372,7 @@ public class FirstPersonHandPoses {
                         this.miningPoseFunctionSupplier,
                         this.basePoseSequenceSupplier,
                         this.raiseSequence,
+                        this.legacyRaiseSequence,
                         this.lowerSequence,
                         this.raiseToPoseTransition,
                         this.poseToLowerTransition,

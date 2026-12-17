@@ -44,7 +44,7 @@ public class MixinShaderManager {
                     }
                     repaired.put(vertexId, locomotion$withSource(vertex, replacement.get().vertex()));
                     repaired.put(fragmentId, locomotion$withSource(fragment, replacement.get().fragment()));
-                    locomotion$shaderLogger.info("Applied 26.3 compatibility to legacy Refined {} shaders from {} / {}",
+                    locomotion$shaderLogger.info("Applied compatibility fix to legacy Refined {} shaders from {} / {}",
                             shader, vertex.sourcePackId(), fragment.sourcePackId());
                 }
             } catch (IOException | UncheckedIOException exception) {

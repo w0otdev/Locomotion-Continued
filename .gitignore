@@ -2,6 +2,7 @@
 
 .gradle/
 build/
+/dist/
 out/
 classes/
 
@@ -18,18 +19,15 @@ build.properties
 ### Minecraft ###
 .runs/
 run/
+/logs/
+/locomotion-3d-items.zip
 
-# java
-
-hs_err_*.log
-replay_*.log
+### Logs and JVM diagnostics ###
+*.log
 *.hprof
 *.jfr
 
-# Local port verification logs
-/port-*.log
-scripts/Test-Compatibility.ps1
-/scripts
+### Local scripts and documentation ###
+/scripts/
 *.md
 /docs
-*.log

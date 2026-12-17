@@ -56,6 +56,10 @@
   "locomotion.config.option.enable_first_person_renderer.description": "Whether Locomotion's first person player animations should be used or not. Unlike most other animations provided, this one has its own separate renderer that completely overwrites Vanilla's first person renderer. Disable this to show Vanilla's first person player renderer, or for compatibility with mods that integrate into Vanilla's first person renderer.",
   "locomotion.config.option.enable_first_person_renderer.enabled": "Enabled",
   "locomotion.config.option.enable_first_person_renderer.disabled": "Disabled",
+  "locomotion.config.option.enable_first_person_sounds.name": "Weapon and Combat Sounds",
+  "locomotion.config.option.enable_first_person_sounds.description": "Play Locomotion sound effects when equipping items, swinging weapons, hitting targets, and charging bows or tridents.",
+  "locomotion.config.option.use_new_tool_equip_animations.name": "New Tool Equip Animations",
+  "locomotion.config.option.use_new_tool_equip_animations.description": "Give pickaxes, axes, shovels and hoes their own equip animation. Turn off to use the old shared one.",
 
   "locomotion.config.group.first_person_camera_shake.name": "Camera Shake",
   "locomotion.config.group.first_person_camera_shake.description": "Settings for adjusting how intense the camera shake animations are.",

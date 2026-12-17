@@ -1,5 +1,6 @@
 package com.trainguy9512.locomotion.animation.animator.entity.firstperson;
 
+import com.trainguy9512.locomotion.sound.LocomotionSounds;
 import com.trainguy9512.locomotion.LocomotionMain;
 import com.trainguy9512.locomotion.animation.animator.entity.LivingEntityJointAnimator;
 import com.trainguy9512.locomotion.animation.animator.entity.firstperson.handpose.FirstPersonHandPoseSwitching;
@@ -212,6 +213,7 @@ public class FirstPersonJointAnimator implements LivingEntityJointAnimator<Local
         //?} else {
         /*driverContainer.getDriver(HOTBAR_SLOT).setValue(dataReference.getInventory().selected);*/
         //?}
+        LocomotionSounds.tickSelectSound(player);
 
         //? if >= 1.21.11 {
         FirstPersonSpear.extractSpearData(player, driverContainer, montageManager);

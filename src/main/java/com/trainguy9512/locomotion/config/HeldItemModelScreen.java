@@ -442,9 +442,9 @@ public final class HeldItemModelScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractBackground(GuiGraphicsExtractor graphics) {
         if (minecraft.level == null) {
-            super.extractBackground(graphics, mouseX, mouseY, partialTick);
+            super.extractBackground(graphics);
         }
         // Main dock surface
         graphics.fill(panelX, panelY, panelX + panelWidth, panelY + panelHeight, SURFACE_BG);
@@ -456,7 +456,7 @@ public final class HeldItemModelScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
         // Title in header
         graphics.text(font, title, panelX + 8, panelY + 8, TEXT_PRIMARY);
 
@@ -475,7 +475,7 @@ public final class HeldItemModelScreen extends Screen {
 
         // Visual 9-slot Hotbar + Offhand strip when in-game
         if (minecraft.player != null) {
-            renderHotbarStrip(graphics, mouseX, mouseY);
+            renderHotbarStrip(graphics, graphics.mouseX(), graphics.mouseY());
         }
 
         // Only show a notice in the viewport if no world is loaded
@@ -486,7 +486,7 @@ public final class HeldItemModelScreen extends Screen {
                     viewX, height / 2 - 12, viewW, 0xFFFFD080);
         }
 
-        super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+        super.extractRenderState(graphics);
     }
 
     private void renderHotbarStrip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {

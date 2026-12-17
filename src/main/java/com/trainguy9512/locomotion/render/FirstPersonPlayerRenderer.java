@@ -207,7 +207,7 @@ public class FirstPersonPlayerRenderer {
             vertices.addVertex(pose, -7, -7, 0).setColor(-1).setUv(0, 0).setLight(light);
         });
         if (hand.hasMapData) {
-            this.mapRenderer.render(hand.map, poseStack, collector, false, light);
+            this.mapRenderer.submit(hand.map, poseStack, collector, false, light);
         }
     }
 

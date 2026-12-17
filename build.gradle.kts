@@ -1,5 +1,5 @@
 plugins {
-    id("net.fabricmc.fabric-loom") version "1.17.21"
+    id("net.fabricmc.fabric-loom") version "1.20.2"
     `maven-publish`
 }
 
@@ -27,13 +27,13 @@ dependencies {
     }
     val compatMods = providers.gradleProperty("compatMods").orNull.orEmpty().split(",")
     if ("sodium" in compatMods || "iris" in compatMods) {
-        runtimeOnly("maven.modrinth:sodium:mc26.3-0.9.2-fabric")
+        runtimeOnly("maven.modrinth:sodium:mc26.4-0.9.4-fabric")
     }
     if ("iris" in compatMods) {
-        runtimeOnly("maven.modrinth:iris:1.11.7+26.3-fabric")
+        runtimeOnly("maven.modrinth:iris:1.12.4+26.4-fabric")
     }
     if ("skinlayers" in compatMods) {
-        runtimeOnly("maven.modrinth:3dskinlayers:G8BCRxv5")
+        runtimeOnly("maven.modrinth:3dskinlayers:FkP6Rsat")
     }
 }
 

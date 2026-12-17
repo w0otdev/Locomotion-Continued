@@ -180,6 +180,20 @@ public class LocomotionConfigScreen extends Screen {
                 () -> fp.enableRenderer,
                 v -> fp.enableRenderer = v
         );
+        addBooleanRow(
+                "locomotion.config.option.enable_first_person_sounds.name",
+                "locomotion.config.option.enable_first_person_sounds.description",
+                true,
+                () -> fp.enableSounds,
+                v -> fp.enableSounds = v
+        );
+        addBooleanRow(
+                "locomotion.config.option.use_new_tool_equip_animations.name",
+                "locomotion.config.option.use_new_tool_equip_animations.description",
+                true,
+                () -> fp.useNewToolEquipAnimations,
+                v -> fp.useNewToolEquipAnimations = v
+        );
         addFloatRow(
                 "locomotion.config.option.first_person_mining_speed.name",
                 "locomotion.config.option.first_person_mining_speed.description",
@@ -332,7 +346,7 @@ public class LocomotionConfigScreen extends Screen {
         Button btn = Button.builder(Component.translatable(buttonKey), ignored -> action.run())
                 .bounds(0, 0, 166, 18).build();
         Button dummyReset = Button.builder(Component.literal("R"), ignored -> {}).bounds(0, 0, 18, 18).build();
-        dummyReset.visible = false;
+        dummyReset.setVisible(false);
         dummyReset.active = false;
         rows.add(new SettingRow(
                 Component.translatable(labelKey),
@@ -478,7 +492,7 @@ public class LocomotionConfigScreen extends Screen {
                 currentY += SECTION_HEIGHT;
             } else if (item instanceof SettingRow row) {
                 int controlY = currentY + (ROW_HEIGHT - 18) / 2;
-                if (row.resetButton().visible) {
+                if (row.resetButton().isVisible()) {
                     row.resetButton().setPosition(rightEdge - 18, controlY);
                     row.control().setPosition(rightEdge - 18 - 4 - row.control().getWidth(), controlY);
                 } else {
@@ -501,7 +515,7 @@ public class LocomotionConfigScreen extends Screen {
         if (isInListViewport(event.y())) {
             for (RowItem item : rows) {
                 if (item instanceof SettingRow row) {
-                    if (row.resetButton().visible && row.resetButton().mouseClicked(event, doubleClick)) {
+                    if (row.resetButton().isVisible() && row.resetButton().mouseClicked(event, doubleClick)) {
                         return true;
                     }
                     if (row.control().mouseClicked(event, doubleClick)) {
@@ -544,8 +558,8 @@ public class LocomotionConfigScreen extends Screen {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-        super.extractBackground(graphics, mouseX, mouseY, partialTick);
+    public void extractBackground(GuiGraphicsExtractor graphics) {
+        super.extractBackground(graphics);
         graphics.fill(0, 0, width, height, BG_DARK);
         // Header & Footer solid bars
         graphics.fill(0, 0, width, HEADER_HEIGHT, BAR_BG);
@@ -555,7 +569,9 @@ public class LocomotionConfigScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
+        int mouseX = graphics.mouseX();
+        int mouseY = graphics.mouseY();
         Component hoveredDescription = null;
 
         graphics.enableScissor(0, listTop, width, listBottom);
@@ -591,10 +607,8 @@ public class LocomotionConfigScreen extends Screen {
                     graphics.text(font, row.label(), listLeft + 8, currentY + (ROW_HEIGHT - 8) / 2, TEXT_PRIMARY);
                     graphics.disableScissor();
 
-                    row.control().extractRenderState(graphics, mouseX, mouseY, partialTick);
-                    if (row.resetButton().visible) {
-                        row.resetButton().extractRenderState(graphics, mouseX, mouseY, partialTick);
-                    }
+                    row.control().extractRenderState(graphics);
+                    row.resetButton().extractRenderState(graphics);
                 }
                 currentY += ROW_HEIGHT;
                 rowIndex++;
@@ -612,7 +626,7 @@ public class LocomotionConfigScreen extends Screen {
             graphics.fill(trackX, thumbY, trackX + 3, thumbY + thumbH, ACCENT_COLOR);
         }
 
-        super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+        super.extractRenderState(graphics);
 
         if (hoveredDescription != null) {
             graphics.setTooltipForNextFrame(font, hoveredDescription, mouseX, mouseY);

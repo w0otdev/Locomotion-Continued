@@ -6,7 +6,6 @@ import com.trainguy9512.locomotion.animation.joint.skeleton.JointSkeleton;
 import com.trainguy9512.locomotion.animation.joint.JointChannel;
 import com.trainguy9512.locomotion.animation.util.Interpolator;
 import com.trainguy9512.locomotion.animation.util.Transition;
-import net.minecraft.util.Mth;
 import org.jetbrains.annotations.Nullable;
 
 public class LocalSpacePose extends Pose {
@@ -160,7 +159,7 @@ public class LocalSpacePose extends Pose {
             float attributeTime = time;
             if (transition.blendProfile() != null) {
                 attributeTime /= transition.blendProfile().getCustomAttributeProperty(customAttribute, this.jointSkeleton);
-                attributeTime = Mth.clamp(attributeTime, 0, 1);
+                attributeTime = Math.clamp(attributeTime, 0f, 1f);
             }
             attributeTime = transition.easement().ease(attributeTime);
             if (blendMask != null) {
@@ -174,7 +173,7 @@ public class LocalSpacePose extends Pose {
             float jointTime = time;
             if (transition.blendProfile() != null) {
                 jointTime /= transition.blendProfile().getJointProperty(joint, this.jointSkeleton);
-                jointTime = Mth.clamp(jointTime, 0, 1);
+                jointTime = Math.clamp(jointTime, 0f, 1f);
             }
             jointTime = transition.easement().ease(jointTime);
             if (blendMask != null) {

@@ -9,7 +9,7 @@ import java.lang.classfile.instruction.InvokeInstruction;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Verifies the real 26.3 call sites without launching Minecraft or a GPU context. */
+/** Verifies the vanilla call sites without launching Minecraft or a GPU context. */
 class FirstPersonTransformHookTest {
     @Test
     void bothVanillaItemSubmissionBranchesHaveTheExpectedHook() throws IOException {
@@ -20,9 +20,9 @@ class FirstPersonTransformHookTest {
     @Test
     void bothVanillaMapPathsHaveTheExpectedHook() throws IOException {
         String owner = "net/minecraft/client/renderer/FirstPersonHandsAndItemsRenderer";
-        String descriptor = "(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;ILnet/minecraft/world/item/ItemStack;ZLnet/minecraft/client/renderer/state/level/FirstPersonHandsAndItemsRenderState;)V";
-        assertEquals(1, calls("renderOneHandedMap", owner, "renderMap", descriptor));
-        assertEquals(1, calls("renderTwoHandedMap", owner, "renderMap", descriptor));
+        String descriptor = "(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;IZLnet/minecraft/client/renderer/state/level/FirstPersonHandsAndItemsRenderState;)V";
+        assertEquals(1, calls("submitOneHandedMap", owner, "submitMap", descriptor));
+        assertEquals(1, calls("submitTwoHandedMap", owner, "submitMap", descriptor));
     }
 
     private static int calls(String method, String owner, String invokedMethod, String descriptor) throws IOException {

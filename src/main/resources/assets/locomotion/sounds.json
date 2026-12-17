@@ -1,0 +1,2377 @@
+{
+  "hit.club.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/club/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.club.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/club/knockback/hit_club_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/knockback/hit_club_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/knockback/hit_club_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.club.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/club/strong/hit_club_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/strong/hit_club_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/strong/hit_club_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.club.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/club/sweep/hit_club_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/sweep/hit_club_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/sweep/hit_club_03",
+        "stream": false
+      }
+    ]
+  },
+  "hit.club.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/club/weak/hit_club_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/weak/hit_club_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/club/weak/hit_club_03",
+        "stream": false
+      }
+    ]
+  },
+  "hit.dagger.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/dagger/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.dagger.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/dagger/knockback/hit_dagger_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/knockback/hit_dagger_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/knockback/hit_dagger_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.dagger.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/dagger/strong/hit_dagger_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/strong/hit_dagger_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/strong/hit_dagger_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.dagger.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/dagger/sweep/hit_dagger_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/sweep/hit_dagger_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/sweep/hit_dagger_03",
+        "stream": false
+      }
+    ]
+  },
+  "hit.dagger.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/dagger/weak/hit_dagger_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/weak/hit_dagger_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/dagger/weak/hit_dagger_03",
+        "stream": false
+      }
+    ]
+  },
+  "hit.gauntlet.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/gauntlet/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.gauntlet.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/gauntlet/knockback/hit_gauntlet_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/knockback/hit_gauntlet_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/knockback/hit_gauntlet_03",
+        "stream": false
+      }
+    ]
+  },
+  "hit.gauntlet.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/gauntlet/strong/hit_gauntlet_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/strong/hit_gauntlet_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/strong/hit_gauntlet_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.gauntlet.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/gauntlet/sweep/hit_gauntlet_07",
+        "stream": false
+      }
+    ]
+  },
+  "hit.gauntlet.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/gauntlet/weak/hit_gauntlet_08",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/weak/hit_gauntlet_09",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/weak/hit_gauntlet_10",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/gauntlet/weak/hit_gauntlet_11",
+        "stream": false
+      }
+    ]
+  },
+  "hit.glaive.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/glaive/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/glaive/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/glaive/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/glaive/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.katana.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/katana/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/katana/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/katana/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/katana/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.katana.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/katana/knockback/hit_katana_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/katana/knockback/hit_katana_02",
+        "stream": false
+      }
+    ]
+  },
+  "hit.katana.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/katana/strong/hit_katana_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/katana/strong/hit_katana_02",
+        "stream": false
+      }
+    ]
+  },
+  "hit.katana.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/katana/sweep/hit_katana_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/katana/sweep/hit_katana_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.katana.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/katana/weak/hit_katana_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/katana/weak/hit_katana_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.mace.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/mace/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.mace.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/mace/knockback/hit_hammer_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/knockback/hit_hammer_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/knockback/hit_hammer_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/knockback/hit_hammer_08",
+        "stream": false
+      }
+    ]
+  },
+  "hit.mace.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/mace/strong/hit_hammer_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/strong/hit_hammer_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/strong/hit_hammer_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/strong/hit_hammer_08",
+        "stream": false
+      }
+    ]
+  },
+  "hit.mace.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/mace/sweep/hit_hammer_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/sweep/hit_hammer_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/sweep/hit_hammer_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/sweep/hit_hammer_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.mace.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/mace/weak/hit_hammer_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/weak/hit_hammer_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/weak/hit_hammer_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/mace/weak/hit_hammer_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.scythe.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/scythe/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.scythe.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/scythe/knockback/hit_scythe_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/knockback/hit_scythe_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/knockback/hit_scythe_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.scythe.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/scythe/strong/hit_scythe_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/strong/hit_scythe_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/strong/hit_scythe_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.scythe.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/scythe/sweep/hit_scythe_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/sweep/hit_scythe_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/sweep/hit_scythe_03",
+        "stream": false
+      }
+    ]
+  },
+  "hit.scythe.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/scythe/weak/hit_scythe_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/weak/hit_scythe_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/scythe/weak/hit_scythe_03",
+        "stream": false
+      }
+    ]
+  },
+  "hit.sickle.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/sickle/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.sickle.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/sickle/knockback/hit_sickle_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/knockback/hit_sickle_07",
+        "stream": false
+      }
+    ]
+  },
+  "hit.sickle.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/sickle/strong/hit_sickle_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/strong/hit_sickle_07",
+        "stream": false
+      }
+    ]
+  },
+  "hit.sickle.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/sickle/sweep/hit_sickle_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/sweep/hit_sickle_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/sweep/hit_sickle_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/sweep/hit_sickle_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/sweep/hit_sickle_05",
+        "stream": false
+      }
+    ]
+  },
+  "hit.sickle.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/sickle/weak/hit_sickle_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/weak/hit_sickle_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/weak/hit_sickle_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/weak/hit_sickle_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/sickle/weak/hit_sickle_05",
+        "stream": false
+      }
+    ]
+  },
+  "hit.spear.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/spear/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/spear/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/spear/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/spear/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.spear.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/spear/knockback/hit_spear_05",
+        "stream": false
+      }
+    ]
+  },
+  "hit.spear.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/spear/strong/hit_spear_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/spear/strong/hit_spear_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/spear/strong/hit_spear_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/spear/strong/hit_spear_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.spear.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/spear/sweep/hit_spear_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/spear/sweep/hit_spear_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/spear/sweep/hit_spear_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/spear/sweep/hit_spear_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.spear.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/spear/weak/hit_spear_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.staff.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/staff/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.staff.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/staff/knockback/hit_staff_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/knockback/hit_staff_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/knockback/hit_staff_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.staff.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/staff/strong/hit_staff_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/strong/hit_staff_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/strong/hit_staff_06",
+        "stream": false
+      }
+    ]
+  },
+  "hit.staff.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/staff/sweep/hit_staff_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/sweep/hit_staff_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/sweep/hit_staff_03",
+        "stream": false
+      }
+    ]
+  },
+  "hit.staff.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/staff/weak/hit_staff_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/weak/hit_staff_08",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/staff/weak/hit_staff_09",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.axe.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/axe/strong/hit_axe_strong_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/axe/strong/hit_axe_strong_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/axe/strong/hit_axe_strong_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/axe/strong/hit_axe_strong_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/axe/strong/hit_axe_strong_05",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.axe.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/axe/weak/hit_axe_weak_01",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.general.crit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/crit/crit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/crit/crit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/crit/crit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/crit/crit_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.general.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/knockback/hit_sword_knockback_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/knockback/hit_sword_knockback_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/knockback/hit_sword_knockback_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/knockback/hit_sword_knockback_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/knockback/hit_sword_knockback_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/knockback/hit_sword_knockback_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/knockback/hit_sword_knockback_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/knockback/hit_sword_knockback_08",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.general.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/strong/hit_axe_strong_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/strong/hit_axe_strong_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/strong/hit_axe_strong_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/strong/hit_axe_strong_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/strong/hit_axe_strong_05",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.general.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/general/weak/hit_axe_weak_01",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.sword.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_08",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.sword.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/strong/hit_sword_strong_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/strong/hit_sword_strong_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/strong/hit_sword_strong_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/strong/hit_sword_strong_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.sword.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_08",
+        "stream": false
+      }
+    ]
+  },
+  "hit.weapon_n_tool.sword.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/weak/hit_sword_weak_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/weak/hit_sword_weak_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/weak/hit_sword_weak_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/weapon_n_tool/sword/weak/hit_sword_weak_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.whip.knockback": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/whip/knockback/hit_whip_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/knockback/hit_whip_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/knockback/hit_whip_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/knockback/hit_whip_08",
+        "stream": false
+      }
+    ]
+  },
+  "hit.whip.strong": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/whip/strong/hit_whip_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/strong/hit_whip_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/strong/hit_whip_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/strong/hit_whip_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.whip.sweep": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/whip/sweep/hit_whip_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/sweep/hit_whip_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/sweep/hit_whip_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/sweep/hit_whip_04",
+        "stream": false
+      }
+    ]
+  },
+  "hit.whip.weak": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:hit/whip/weak/hit_whip_09",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/weak/hit_whip_10",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/weak/hit_whip_11",
+        "stream": false
+      },
+      {
+        "name": "locomotion:hit/whip/weak/hit_whip_12",
+        "stream": false
+      }
+    ]
+  },
+  "select.axe.general": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/axe/general/select_general_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/axe/general/select_general_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/axe/general/select_general_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.bow": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/bow/select_bow_01",
+        "stream": false
+      }
+    ]
+  },
+  "select.club": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/club/select_club_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/club/select_club_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/club/select_club_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.crossbow": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/crossbow/select_bow_01",
+        "stream": false
+      }
+    ]
+  },
+  "select.glaive": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/glaive/select_glaive_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/glaive/select_glaive_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/glaive/select_glaive_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/glaive/select_glaive_04",
+        "stream": false
+      }
+    ]
+  },
+  "select.hoe.general": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/hoe/general/select_general_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/hoe/general/select_general_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/hoe/general/select_general_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.katana": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/katana/select_katana_01",
+        "stream": false
+      }
+    ]
+  },
+  "select.mace": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/mace/select_mace_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/mace/select_mace_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/mace/select_mace_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.pickaxe.copper": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/pickaxe/copper/select_pickaxe_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/copper/select_pickaxe_metal_02",
+        "stream": false
+      }
+    ]
+  },
+  "select.pickaxe.diamond": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/pickaxe/diamond/select_pickaxe_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/diamond/select_pickaxe_metal_02",
+        "stream": false
+      }
+    ]
+  },
+  "select.pickaxe.general": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/pickaxe/general/select_pickaxe_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/general/select_pickaxe_metal_02",
+        "stream": false
+      }
+    ]
+  },
+  "select.pickaxe.gold": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/pickaxe/gold/select_pickaxe_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/gold/select_pickaxe_metal_02",
+        "stream": false
+      }
+    ]
+  },
+  "select.pickaxe.iron": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/pickaxe/iron/select_pickaxe_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/iron/select_pickaxe_metal_02",
+        "stream": false
+      }
+    ]
+  },
+  "select.pickaxe.netherite": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/pickaxe/netherite/select_pickaxe_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/netherite/select_pickaxe_metal_02",
+        "stream": false
+      }
+    ]
+  },
+  "select.pickaxe.stone": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/pickaxe/stone/select_general_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/stone/select_general_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/stone/select_general_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.pickaxe.wooden": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/pickaxe/wooden/select_general_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/wooden/select_general_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/pickaxe/wooden/select_general_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.shovel.general": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/shovel/general/select_general_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/shovel/general/select_general_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/shovel/general/select_general_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.spear": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/spear/select_spear_01",
+        "stream": false
+      }
+    ]
+  },
+  "select.staff": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/staff/select_staff_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/staff/select_staff_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/staff/select_staff_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.sword.copper": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/sword/copper/select_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/copper/select_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/copper/select_sword_metal_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.sword.diamond": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/sword/diamond/select_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/diamond/select_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/diamond/select_sword_metal_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.sword.general": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/sword/general/select_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/general/select_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/general/select_sword_metal_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.sword.gold": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/sword/gold/select_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/gold/select_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/gold/select_sword_metal_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.sword.iron": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/sword/iron/select_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/iron/select_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/iron/select_sword_metal_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.sword.netherite": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/sword/netherite/select_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/netherite/select_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/netherite/select_sword_metal_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.sword.stone": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/sword/stone/select_general_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/stone/select_general_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/stone/select_general_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.sword.wooden": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/sword/wooden/select_general_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/wooden/select_general_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/sword/wooden/select_general_03",
+        "stream": false
+      }
+    ]
+  },
+  "select.trident": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/trident/select_trident",
+        "stream": false
+      }
+    ]
+  },
+  "select.whip": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:select/whip/select_whip_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/whip/select_whip_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:select/whip/select_whip_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.axe.copper": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/axe/copper/swing_axe_heavy_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/copper/swing_axe_heavy_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/copper/swing_axe_heavy_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.axe.diamond": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/axe/diamond/swing_axe_heavy_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/diamond/swing_axe_heavy_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/diamond/swing_axe_heavy_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.axe.general": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/axe/general/swing_axe_heavy_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/general/swing_axe_heavy_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/general/swing_axe_heavy_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.axe.gold": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/axe/gold/swing_axe_heavy_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/gold/swing_axe_heavy_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/gold/swing_axe_heavy_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.axe.iron": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/axe/iron/swing_axe_heavy_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/iron/swing_axe_heavy_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/iron/swing_axe_heavy_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.axe.netherite": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/axe/netherite/swing_axe_heavy_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/netherite/swing_axe_heavy_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/netherite/swing_axe_heavy_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.axe.stone": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/axe/stone/swing_axe_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/stone/swing_axe_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/stone/swing_axe_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.axe.wooden": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/axe/wooden/swing_axe_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/wooden/swing_axe_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/axe/wooden/swing_axe_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.club": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/club/swing_club_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/club/swing_club_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/club/swing_club_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.dagger": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/dagger/swing_dagger_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/dagger/swing_dagger_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/dagger/swing_dagger_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/dagger/swing_dagger_04",
+        "stream": false
+      }
+    ]
+  },
+  "swing.empty_hand": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/empty_hand/punch_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/empty_hand/punch_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/empty_hand/punch_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/empty_hand/punch_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/empty_hand/punch_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/empty_hand/punch_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/empty_hand/punch_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/empty_hand/punch_08",
+        "stream": false
+      }
+    ]
+  },
+  "swing.gauntlet": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/gauntlet/swing_gauntlet_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/gauntlet/swing_gauntlet_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/gauntlet/swing_gauntlet_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/gauntlet/swing_gauntlet_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/gauntlet/swing_gauntlet_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/gauntlet/swing_gauntlet_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/gauntlet/swing_gauntlet_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/gauntlet/swing_gauntlet_08",
+        "stream": false
+      }
+    ]
+  },
+  "swing.glaive": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/glaive/swing_glaive_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/glaive/swing_glaive_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/glaive/swing_glaive_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/glaive/swing_glaive_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/glaive/swing_glaive_05",
+        "stream": false
+      }
+    ]
+  },
+  "swing.katana": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/katana/swing_katana_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/katana/swing_katana_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/katana/swing_katana_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.mace": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/mace/swing_hammer_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/mace/swing_hammer_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/mace/swing_hammer_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.pickaxe.general": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/pickaxe/general/swing_pickaxe_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/pickaxe/general/swing_pickaxe_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/pickaxe/general/swing_pickaxe_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.rods": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/rods/swing_sword_wooden_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/rods/swing_sword_wooden_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/rods/swing_sword_wooden_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/rods/swing_sword_wooden_04",
+        "stream": false
+      }
+    ]
+  },
+  "swing.scythe": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/scythe/swing_scythe_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/scythe/swing_scythe_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/scythe/swing_scythe_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/scythe/swing_scythe_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/scythe/swing_scythe_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/scythe/swing_scythe_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/scythe/swing_scythe_07",
+        "stream": false
+      }
+    ]
+  },
+  "swing.sickle": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/sickle/swing_sickle_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sickle/swing_sickle_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sickle/swing_sickle_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sickle/swing_sickle_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sickle/swing_sickle_05",
+        "stream": false
+      }
+    ]
+  },
+  "swing.spear": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/spear/swing_spear_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/spear/swing_spear_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/spear/swing_spear_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.staff": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/staff/swing_staff_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/staff/swing_staff_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/staff/swing_staff_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/staff/swing_staff_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/staff/swing_staff_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/staff/swing_staff_06",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/staff/swing_staff_07",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/staff/swing_staff_08",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/staff/swing_staff_09",
+        "stream": false
+      }
+    ]
+  },
+  "swing.sword.copper": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/sword/copper/swing_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/copper/swing_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/copper/swing_sword_metal_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/copper/swing_sword_metal_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/copper/swing_sword_metal_05",
+        "stream": false
+      }
+    ]
+  },
+  "swing.sword.diamond": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/sword/diamond/swing_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/diamond/swing_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/diamond/swing_sword_metal_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/diamond/swing_sword_metal_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/diamond/swing_sword_metal_05",
+        "stream": false
+      }
+    ]
+  },
+  "swing.sword.general": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/sword/general/swing_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/general/swing_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/general/swing_sword_metal_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/general/swing_sword_metal_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/general/swing_sword_metal_05",
+        "stream": false
+      }
+    ]
+  },
+  "swing.sword.gold": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/sword/gold/swing_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/gold/swing_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/gold/swing_sword_metal_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/gold/swing_sword_metal_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/gold/swing_sword_metal_05",
+        "stream": false
+      }
+    ]
+  },
+  "swing.sword.iron": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/sword/iron/swing_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/iron/swing_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/iron/swing_sword_metal_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/iron/swing_sword_metal_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/iron/swing_sword_metal_05",
+        "stream": false
+      }
+    ]
+  },
+  "swing.sword.netherite": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/sword/netherite/swing_sword_metal_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/netherite/swing_sword_metal_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/netherite/swing_sword_metal_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/netherite/swing_sword_metal_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/netherite/swing_sword_metal_05",
+        "stream": false
+      }
+    ]
+  },
+  "swing.sword.stone": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/sword/stone/swing_sword_stone_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/stone/swing_sword_stone_02",
+        "stream": false
+      }
+    ]
+  },
+  "swing.sword.wooden": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/sword/wooden/swing_sword_wooden_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/wooden/swing_sword_wooden_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/wooden/swing_sword_wooden_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/sword/wooden/swing_sword_wooden_04",
+        "stream": false
+      }
+    ]
+  },
+  "swing.trident": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/trident/swing_trident_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/trident/swing_trident_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/trident/swing_trident_03",
+        "stream": false
+      }
+    ]
+  },
+  "swing.whip": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:swing/whip/swing_whip_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/whip/swing_whip_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/whip/swing_whip_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:swing/whip/swing_whip_04",
+        "stream": false
+      }
+    ]
+  },
+  "use.bow.charge": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:use/bow/charge/use_bow_charge_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:use/bow/charge/use_bow_charge_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:use/bow/charge/use_bow_charge_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:use/bow/charge/use_bow_charge_04",
+        "stream": false
+      }
+    ]
+  },
+  "use.trident.charge": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:use/trident/charge/use_trident_charge_01",
+        "stream": false
+      }
+    ]
+  },
+  "vanilla.entity.arrow.hit": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:vanilla/entity/arrow/hit/arrow_hit_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/entity/arrow/hit/arrow_hit_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/entity/arrow/hit/arrow_hit_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/entity/arrow/hit/arrow_hit_04",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/entity/arrow/hit/arrow_hit_05",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/entity/arrow/hit/arrow_hit_06",
+        "stream": false
+      }
+    ]
+  },
+  "vanilla.entity.arrow.shoot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:vanilla/entity/arrow/shoot/arrow_shoot_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/entity/arrow/shoot/arrow_shoot_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/entity/arrow/shoot/arrow_shoot_03",
+        "stream": false
+      }
+    ]
+  },
+  "vanilla.entity.experience_orb.pickup": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:vanilla/entity/experience_orb/pickup/experience_orb_pickup",
+        "stream": false
+      }
+    ]
+  },
+  "vanilla.entity.player.levelup": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:vanilla/entity/player/levelup/levelup",
+        "stream": false
+      }
+    ]
+  },
+  "vanilla.item.trident.throw": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "locomotion:vanilla/item/trident/throw/trident_throw_01",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/item/trident/throw/trident_throw_02",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/item/trident/throw/trident_throw_03",
+        "stream": false
+      },
+      {
+        "name": "locomotion:vanilla/item/trident/throw/trident_throw_04",
+        "stream": false
+      }
+    ]
+  }
+}

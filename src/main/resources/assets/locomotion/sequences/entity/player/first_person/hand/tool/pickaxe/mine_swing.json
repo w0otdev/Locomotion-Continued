@@ -2,7 +2,11 @@
     "format_version": 6,
     "joint_skeleton": "locomotion:entity/player/first_person",
     "length": 0.333,
-    "time_markers": {},
+    "time_markers": {
+        "swing": [
+            0.183
+        ]
+    },
     "custom_attributes": {
         "crossbow_pull_property": {
             "0.0": 0.0

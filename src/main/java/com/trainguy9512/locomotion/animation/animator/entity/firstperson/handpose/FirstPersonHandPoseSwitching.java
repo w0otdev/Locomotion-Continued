@@ -13,6 +13,7 @@ import com.trainguy9512.locomotion.animation.pose.function.statemachine.*;
 import com.trainguy9512.locomotion.animation.util.Easing;
 import com.trainguy9512.locomotion.animation.util.TimeSpan;
 import com.trainguy9512.locomotion.animation.util.Transition;
+import com.trainguy9512.locomotion.sound.LocomotionSounds;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.component.TypedDataComponent;
 import net.minecraft.resources.Identifier;
@@ -137,7 +138,10 @@ public class FirstPersonHandPoseSwitching {
         posePoseFunction = MontageSlotFunction.of(posePoseFunction, FirstPersonMontages.getAttackSlot(hand));
 
         PoseFunction<LocalSpacePose> raisePoseFunction;
-        raisePoseFunction = SequencePlayerFunction.builder(handPose.raiseSequence()).isAdditive(true, SequenceReferencePoint.END).build();
+        raisePoseFunction = SequencePlayerFunction.builder(handPose.resolveRaiseSequence())
+                .isAdditive(true, SequenceReferencePoint.END)
+                .bindToTimeMarker("sword_catch", context -> LocomotionSounds.playSwordCatchSound())
+                .build();
         raisePoseFunction = ApplyAdditiveFunction.of(basePoseFunction, raisePoseFunction);
         raisePoseFunction = MontageSlotFunction.of(raisePoseFunction, FirstPersonMontages.getAttackSlot(hand));
 

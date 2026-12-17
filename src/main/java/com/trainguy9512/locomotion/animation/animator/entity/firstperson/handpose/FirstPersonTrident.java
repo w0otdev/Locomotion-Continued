@@ -14,6 +14,7 @@ import com.trainguy9512.locomotion.animation.pose.function.statemachine.*;
 import com.trainguy9512.locomotion.animation.util.Easing;
 import com.trainguy9512.locomotion.animation.util.TimeSpan;
 import com.trainguy9512.locomotion.animation.util.Transition;
+import com.trainguy9512.locomotion.sound.LocomotionSounds;
 import net.minecraft.world.InteractionHand;
 
 import java.util.Set;
@@ -72,6 +73,7 @@ public class FirstPersonTrident {
                         ))
                         .addOutboundTransition(StateTransition.builder(TRIDENT_CHARGE_THROW_STATE)
                                 .isTakenIfTrue(StateTransition.takeIfBooleanDriverTrue(usingItemDriverKey))
+                                .bindToOnTransitionTaken(context -> LocomotionSounds.playTridentChargeSound())
                                 .setTiming(Transition.builder(TimeSpan.of60FramesPerSecond(10)).setEasement(Easing.SINE_IN_OUT).build())
                                 .build())
                         .build())

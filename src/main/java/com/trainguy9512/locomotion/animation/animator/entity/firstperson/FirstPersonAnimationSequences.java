@@ -16,6 +16,10 @@ public class FirstPersonAnimationSequences {
     public static final Identifier HAND_TOOL_POSE = makeIdentifier("hand/tool/pose");
     public static final Identifier HAND_TOOL_LOWER = makeIdentifier("hand/tool/lower");
     public static final Identifier HAND_TOOL_RAISE = makeIdentifier("hand/tool/raise");
+    public static final Identifier HAND_TOOL_PICKAXE_RAISE = makeIdentifier("hand/tool/pickaxe/raise");
+    public static final Identifier HAND_TOOL_AXE_RAISE = makeIdentifier("hand/tool/axe/raise");
+    public static final Identifier HAND_TOOL_SHOVEL_RAISE = makeIdentifier("hand/tool/shovel/raise");
+    public static final Identifier HAND_TOOL_HOE_RAISE = makeIdentifier("hand/tool/hoe/raise");
     public static final Identifier HAND_TOOL_PICKAXE_MINE_SWING = makeIdentifier("hand/tool/pickaxe/mine_swing");
     public static final Identifier HAND_TOOL_AXE_MINE_SWING = makeIdentifier("hand/tool/axe/mine_swing");
     public static final Identifier HAND_TOOL_SHOVEL_MINE_SWING = makeIdentifier("hand/tool/shovel/mine_swing");

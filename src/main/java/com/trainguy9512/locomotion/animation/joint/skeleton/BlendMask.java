@@ -1,7 +1,6 @@
 package com.trainguy9512.locomotion.animation.joint.skeleton;
 
 import com.google.common.collect.Maps;
-import net.minecraft.util.Mth;
 
 import java.util.Map;
 import java.util.Set;
@@ -41,7 +40,7 @@ public class BlendMask extends SkeletonPropertyDefinition<Float> {
          * @param weight                Weight value between 0 and 1.
          */
         public Builder defineForJoint(String jointName, float weight) {
-            this.jointWeights.put(jointName, Mth.clamp(weight, 0f, 1f));
+            this.jointWeights.put(jointName, Math.clamp(weight, 0f, 1f));
             return this;
         }
 
@@ -61,7 +60,7 @@ public class BlendMask extends SkeletonPropertyDefinition<Float> {
          * @param weight                Weight value between 0 and 1.
          */
         public Builder defineForCustomAttribute(String customAttributeName, float weight) {
-            this.jointWeights.put(customAttributeName, Mth.clamp(weight, 0f, 1f));
+            this.jointWeights.put(customAttributeName, Math.clamp(weight, 0f, 1f));
             return this;
         }
 

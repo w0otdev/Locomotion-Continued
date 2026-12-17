@@ -10,6 +10,7 @@ import com.trainguy9512.locomotion.animation.pose.function.montage.MontageConfig
 import com.trainguy9512.locomotion.animation.pose.function.montage.MontageManager;
 import com.trainguy9512.locomotion.animation.pose.function.montage.MontageSlotFunction;
 import com.trainguy9512.locomotion.animation.util.Easing;
+import com.trainguy9512.locomotion.sound.LocomotionSounds;
 import com.trainguy9512.locomotion.util.LocomotionMultiVersionWrappers;
 import com.trainguy9512.locomotion.animation.util.TimeSpan;
 import com.trainguy9512.locomotion.animation.util.Transition;
@@ -185,6 +186,7 @@ public class FirstPersonAttackAnimations {
                 }
 
                 playAttackAnimation(montageManager, rule);
+                LocomotionSounds.playAttackSwingSound(attackAnimationContext.item());
                 return;
             }
         }

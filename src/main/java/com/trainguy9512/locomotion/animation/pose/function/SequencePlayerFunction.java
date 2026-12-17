@@ -9,7 +9,6 @@ import com.trainguy9512.locomotion.animation.pose.LocalSpacePose;
 import com.trainguy9512.locomotion.resource.LocomotionResources;
 import com.trainguy9512.locomotion.animation.util.TimeSpan;
 import net.minecraft.resources.Identifier;
-import net.minecraft.util.Mth;
 import com.mojang.datafixers.util.Pair;
 import org.jetbrains.annotations.NotNull;
 
@@ -80,10 +79,21 @@ public class SequencePlayerFunction extends TimeBasedPoseFunction<LocalSpacePose
     @Override
     public void tick(PoseTickEvaluationContext context) {
         super.tick(context);
-        Set<String> timeMarkersToFire = LocomotionResources.getOrThrowAnimationSequence(this.animationSequence).getMarkersInRange(TimeSpan.ofTicks(this.ticksElapsed.getCurrentValue()), TimeSpan.ofTicks(this.ticksElapsed.getCurrentValue() + this.playRate), this.isLooping);
+        AnimationSequence sequence = LocomotionResources.getOrThrowAnimationSequence(this.animationSequence);
+        Set<String> timeMarkersToFire = sequence.getMarkersInRange(TimeSpan.ofTicks(this.ticksElapsed.getCurrentValue()), TimeSpan.ofTicks(this.ticksElapsed.getCurrentValue() + this.playRate), this.isLooping);
         for (String timeMarker : timeMarkersToFire) {
             if (this.timeMarkerBindings.containsKey(timeMarker)) {
                 this.timeMarkerBindings.get(timeMarker).accept(context);
+            }
+        }
+        if (this.isLooping && this.timeMarkerBindings.containsKey("__loop__")) {
+            float lengthInTicks = sequence.length().inTicks();
+            if (lengthInTicks > 0f) {
+                float current = this.ticksElapsed.getCurrentValue();
+                float prev = current - this.playRate;
+                if (prev >= 0f && (int) (prev / lengthInTicks) < (int) (current / lengthInTicks)) {
+                    this.timeMarkerBindings.get("__loop__").accept(context);
+                }
             }
         }
     }
@@ -121,8 +131,8 @@ public class SequencePlayerFunction extends TimeBasedPoseFunction<LocalSpacePose
             remainingTimePreviously = lengthInTicks - ((this.ticksElapsed.getCurrentValue() - this.playRate) % lengthInTicks);
             remainingTimeCurrently = lengthInTicks - (this.ticksElapsed.getCurrentValue() % lengthInTicks);
         } else {
-            remainingTimePreviously = lengthInTicks - (Mth.clamp(this.ticksElapsed.getCurrentValue() - this.playRate, 0, lengthInTicks));
-            remainingTimeCurrently = lengthInTicks - (Mth.clamp(this.ticksElapsed.getCurrentValue(), 0, lengthInTicks));
+            remainingTimePreviously = lengthInTicks - Math.clamp(this.ticksElapsed.getCurrentValue() - this.playRate, 0f, lengthInTicks);
+            remainingTimeCurrently = lengthInTicks - Math.clamp(this.ticksElapsed.getCurrentValue(), 0f, lengthInTicks);
         }
         return Pair.of(TimeSpan.ofTicks(remainingTimePreviously), TimeSpan.ofTicks(remainingTimeCurrently));
     }

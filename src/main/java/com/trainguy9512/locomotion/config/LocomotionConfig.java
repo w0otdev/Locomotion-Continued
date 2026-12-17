@@ -114,6 +114,8 @@ public class LocomotionConfig {
             public HeldItemModelSettings heldItemModels = new HeldItemModelSettings();
 
             public boolean enableRenderer = true;
+            public boolean enableSounds = true;
+            public boolean useNewToolEquipAnimations = true;
 
             public boolean enableCameraRotationDamping = true;
             public float cameraRotationStiffnessFactor = 0.3f;

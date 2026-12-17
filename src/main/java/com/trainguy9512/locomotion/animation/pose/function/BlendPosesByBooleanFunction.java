@@ -9,7 +9,6 @@ import com.trainguy9512.locomotion.animation.driver.VariableDriver;
 import com.trainguy9512.locomotion.animation.pose.LocalSpacePose;
 import com.trainguy9512.locomotion.animation.util.Easing;
 import com.trainguy9512.locomotion.animation.util.TimeSpan;
-import net.minecraft.util.Mth;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.Optional;
@@ -83,7 +82,7 @@ public class BlendPosesByBooleanFunction implements PoseFunction<LocalSpacePose>
             }
 
             currentBlendValue += increment;
-            currentBlendValue = Mth.clamp(currentBlendValue, 0, 1);
+            currentBlendValue = Math.clamp(currentBlendValue, 0f, 1f);
 
             this.blendValueDriver.setValue(currentBlendValue);
         } else {

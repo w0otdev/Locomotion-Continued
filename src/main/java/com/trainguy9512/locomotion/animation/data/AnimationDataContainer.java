@@ -56,15 +56,16 @@ public class AnimationDataContainer implements DriverGetter {
     }
 
     public void tick() {
-        this.montageManager.tick();
         this.drivers.values().forEach(Driver::tick);
         this.getDriver(this.gameTimeTicksDriverKey).setValue(this.getDriver(this.gameTimeTicksDriverKey).getCurrentValue() + 1);
-        this.poseFunction.tick(new PoseTickEvaluationContext(
+        PoseTickEvaluationContext tickContext = new PoseTickEvaluationContext(
                 this,
                 this.montageManager,
                 false,
                 this.getDriverValue(this.gameTimeTicksDriverKey)
-        ));
+        );
+        this.montageManager.tick(tickContext);
+        this.poseFunction.tick(tickContext);
     }
 
     public void postTick() {
