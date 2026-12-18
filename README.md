@@ -1,3 +1,6 @@
+# DISCLAIMER
+This is an unofficial fork of Locomotion for 26.x Minecraft, all the credits goes to Trainguy.
+
 # 🚂 Locomotion
 
 (Formerly known as Trainguy's Animation Overhaul)
